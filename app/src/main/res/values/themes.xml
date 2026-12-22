@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MiniBall" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#0F0F28</item>
+        <item name="colorAccent">#FFD700</item>
+    </style>
+</resources>
